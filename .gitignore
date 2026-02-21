@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+snapshot-output/
+.blob/
+playwright/.cache/
+
+# IDE / Editor
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files (if any)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
